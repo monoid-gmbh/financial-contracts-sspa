@@ -1,0 +1,4 @@
+-- The core financial-contracts library is provided by the flake dev shell as a
+-- pre-built Nix package (registered in GHC's package db), so this project only
+-- needs to build itself.
+packages: .
