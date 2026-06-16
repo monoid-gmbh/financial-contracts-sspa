@@ -1,0 +1,48 @@
+{
+  "nodes": {
+    "financial-contracts": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1781625116,
+        "narHash": "sha256-rfK+k+XS8YPfdY53gPAIdWU3bYWEnidME0UOTFleKS8=",
+        "owner": "yveshauser",
+        "repo": "financial_contracts",
+        "rev": "4761e42594d3cfc61b200e3df5dbadeaea4df280",
+        "type": "github"
+      },
+      "original": {
+        "owner": "yveshauser",
+        "repo": "financial_contracts",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1781454065,
+        "narHash": "sha256-d2xfDjnfRuf/xYGdu9VVRHiav/2w5hDL/5cw2TuVAXw=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "9eac87a12312b8f60dd52e1c6e1a265f6fc7f5fc",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "financial-contracts": "financial-contracts",
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
