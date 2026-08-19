@@ -1,8 +1,7 @@
 -- | Swiss structured products (the SVSP / SSPA Swiss Derivative Map,
 -- https://sspa.ch/en/lab/), built on the @financial-contracts@ DSL.
 --
--- Each SVSP product category lives in its own module, mirroring the
--- reference @daml-sspa@ project's directory layout:
+-- Each SVSP product category lives in its own module
 --
 --   * "Contracts.SSPA.CapitalProtection" -- 11xx
 --   * "Contracts.SSPA.YieldEnhancement"  -- 12xx

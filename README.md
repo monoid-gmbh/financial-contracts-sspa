@@ -9,8 +9,7 @@ zero-coupon bonds, LEPO) and the Futhark-accelerated pricing models (`Models`).
 This package adds:
 
 * **product constructors** for the structured products, one module per SVSP
-  category — mirroring the directory layout of the reference
-  [`daml-sspa`](https://github.com/yveshauser/daml-sspa) project:
+  category:
   * `Contracts.SSPA.CapitalProtection` (11xx): Capital Protection Note with
     Participation (1100), with Barrier (1130), with Twin Win (1135), with
     Coupon (1140);
